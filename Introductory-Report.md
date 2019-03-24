@@ -1,3 +1,1 @@
--description
--designs
--sketch
+When the course started, we were sure that we would build something that runs on wheels. A radio controlled cart or something like that. As we got more familiar with the parts etc. it turned out way too hard to complete at least for us. When we noticed the 3rd Project Requirement, sensor, we started thinking about making a car that knows where it's going by using those sensors. 
