@@ -1,1 +1,1 @@
-Welcome to the line-follower-robot wiki!
+Welcome to the line-follower-robot documentation page!
