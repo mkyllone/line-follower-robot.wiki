@@ -3,6 +3,6 @@ When the course started, we were sure that we would build something that runs on
 
 
 Bill of Materials:
-•	Arduino Uno (1050-1024-ND)
-•	2x DC Motor (1568-1161-ND)
-•	2x Follow the line sensor (1568-1554-ND)
+- Arduino Uno (1050-1024-ND)
+- 2x DC Motor (1568-1161-ND)
+- 2x Follow the line sensor (1568-1554-ND)
