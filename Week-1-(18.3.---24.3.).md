@@ -11,3 +11,5 @@ We decided to use two sensors to detect a line on the floor and two motors for m
 We realized that its more reasonable to make a 3-wheel robot instead of a 4-wheel. Two wheels with motors will be placed in front of the robot and only one rotating wheel on the back of the robot. 
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/sketch_2.png)
+
+Next week we are going to make more accurate pictures of the robot itself and of the electric circuit. Second goal would be getting the parts and start with the building of the robot.
