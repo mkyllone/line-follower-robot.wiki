@@ -1,1 +1,2 @@
-Welcome to the line-follower-robot wiki!
+Principles of Digital Fabrication course
+Markus Kyllönen & Lassi Perälä
