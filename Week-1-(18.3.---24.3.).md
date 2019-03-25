@@ -1,1 +1,1 @@
-This week, our goal was to come up with the idea for our project. We would make something that moves on wheels for sure. 
+![](https://github.com/mkyllone/line-follower-robot/blob/test/sketch1.png)This week, our goal was to come up with the idea for our project. We would make something that moves on wheels for sure. 
