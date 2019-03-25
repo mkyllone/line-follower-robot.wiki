@@ -6,6 +6,6 @@ The first plan was to use a sensor to detect the walls in front of the car so it
 
 After realizing that making the car turn would become quite difficult with the crash avoiding sensor we had to come up with something else.
 
-We decided to use two sensors to detect a line on the floor and two motors for movement. If line is between both sensors and neither recognizes it, both motors will have same amount of speed so the robot will go straight forward. If sensor on the left side recognizes a line, motor speed on the right side will be increased so the robot turns right.  
+We decided to use two sensors to detect a line on the floor and two motors for movement. If the line is between both sensors and neither recognizes it, both motors will have the same amount of speed so the robot will go straight forward. If the sensor on the left side recognizes a line, motor speed on the right side will be increased so the robot turns right.  
 
-We realized that its more reasonable to make 3-wheel robot instead of 4-wheel. Two wheels with motors will be placed in front of the robot and only one rotating wheel on the back of the robot. 
+We realized that its more reasonable to make a 3-wheel robot instead of a 4-wheel. Two wheels with motors will be placed in front of the robot and only one rotating wheel on the back of the robot. 
