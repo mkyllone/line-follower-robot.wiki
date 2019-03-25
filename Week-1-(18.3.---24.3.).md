@@ -12,4 +12,4 @@ We realized that its more reasonable to make a 3-wheel robot instead of a 4-whee
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/sketch_2.png)
 
-Next week we are going to make more accurate pictures of the robot itself and of the electric circuit. Second goal would be getting the parts and start with the building of the robot.
+Next week we are going to make more accurate models of the robot itself and of the electric circuit. Second goal would be getting the parts and start with the building of the robot.
