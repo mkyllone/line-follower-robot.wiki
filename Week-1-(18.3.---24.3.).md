@@ -2,7 +2,7 @@ This week, our goal was to come up with the idea for our project. We would make 
 
 The first plan was to use a sensor to detect the walls in front of the car so it wouldn't crash. We drew a quick sketch of the car based on our first ideas. 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/sketch_1.png)
-After realizing that making the car turn would become quite difficult with the wall detecting sensor we had to come up with something else.
+After realizing that making the car turn would become quite difficult with the crash avoiding sensor we had to come up with something else.
 
 We decided to use two sensors to detect a line on the floor and two motors for movement. If line is between both sensors and neither recognizes it, both motors will have same amount of speed so the robot will go straight forward. If sensor on the left side recognizes a line, motor speed on the right side will be increased so the robot turns right.  
 
