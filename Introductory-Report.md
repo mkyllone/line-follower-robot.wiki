@@ -2,8 +2,8 @@ When the course started, we were sure that we would build something that runs on
 
 Bill of Materials:
 
--1x Arduino Uno (1050-1024-ND)
--2x DC Motor (1568-1161-ND)
--2x Follow the line sensor (1568-1554-ND)
--2x H-bridge (620-1428-1-ND)
--1x Battery cable (BS6I-MC-ND)
+- 1x Arduino Uno (1050-1024-ND)
+- 2x DC Motor (1568-1161-ND)
+- 2x Follow the line sensor (1568-1554-ND)
+- 2x H-bridge (620-1428-1-ND)
+- 1x Battery cable (BS6I-MC-ND)
