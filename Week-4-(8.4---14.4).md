@@ -6,6 +6,8 @@ This week we started to write the exact code for our robot. We had little troubl
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/truthtable.png)
 
+
+
 Also we started to assembly the parts on the board. H-bridges were so small that we had really trouble soldering the parts, we thought it was a lot easier. After soldering we tried to test our code but we couldn’t get it working in any way. We are still not sure why it didn’t work like we wanted, probably the problem was our bad soldering or wrongly designed circuit board.
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/circuitboard.jpg)
