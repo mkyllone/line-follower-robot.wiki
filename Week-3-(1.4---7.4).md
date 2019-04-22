@@ -4,6 +4,6 @@ This week we started to think about how we can make our robot work like we want.
 
 Next we designed a simple circuit board with Eagle. There are places for two H-bridges and wires for inputs, outputs, GND and power source. After creating PNG-files with the traces and the cutout, we made .rml files in fabmodules and fabricated our circuit board using the milling machine in Fablab. PNG-files are below.
 
-https://github.com/mkyllone/line-follower-robot/blob/test/mill.png
+![](https://github.com/mkyllone/line-follower-robot/blob/test/mill.png)
 
-https://github.com/mkyllone/line-follower-robot/blob/test/top.png
+![](https://github.com/mkyllone/line-follower-robot/blob/test/top.png)
