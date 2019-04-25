@@ -6,13 +6,13 @@ The aim was to make a robot that follows a line and we did succeed on that. We h
 
 Who did what and how:  
 
-Lassi 3d modeled the wheels and printed them using Fusion 360.
-Markus designed the circuit board with Eagle and milled it with Lassi using the fablab's machine.
-Markus designed the code for the arduino using the arduino IDE.
-Markus and Lassi wired things up and put the parts together.
-Bahadir 3d modeled the chassis for the car.
-All the process steps can be easily found from the weekly reports so we aren't going to rewrite them here.
-Source files can be found from the code section of our GitHub.
+Lassi 3d modeled the wheels and printed them using Fusion 360.  
+Markus designed the circuit board with Eagle and milled it with Lassi using the fablab's machine.  
+Markus designed the code for the arduino using the arduino IDE.  
+Markus and Lassi wired things up and put the parts together.  
+Bahadir 3d modeled the chassis for the car.  
+All the process steps can be easily found from the weekly reports so we aren't going to rewrite them here.  
+Source files can be found from the code section of our GitHub.  
 Link to the powerpoint presentation:
 https://docs.google.com/presentation/d/1I6fuetgEOt2vKOuFy7tAwBb9QsPU3m5sf7ucmukqxiI/edit#slide=id.g56b1b3e991_0_5
 
