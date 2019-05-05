@@ -2,4 +2,4 @@ We had a small schedule problems between the team so we were unable to attach th
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/Finished%20prototype%20of%20the%20robot.png)
 
-Repository section contains a short video of the robot.
+Repository section contains a short video of the robot. https://github.com/mkyllone/line-follower-robot/blob/test/robot_video.wmv
