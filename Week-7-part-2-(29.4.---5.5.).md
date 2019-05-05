@@ -8,7 +8,7 @@ After adding some tape to add more friction over the wheels and lifting the back
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/Finished%20prototype%20of%20the%20robot.png)
 
-Repository section contains a short video of the robot finishing the simple course with a slight lifting help.  
+Repository section contains two short videos of the robot finishing the simple course with a slight lifting help.  
 
 https://github.com/mkyllone/line-follower-robot/blob/test/robot_video.mp4
 https://github.com/mkyllone/line-follower-robot/blob/test/robot_video2.mp4
