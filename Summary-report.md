@@ -36,9 +36,9 @@ It would be really easy to measure the sizes of the tiles, and make the robot fo
 2. **Airfield plane dragger**  
 Everyone knows how the airplanes follow the yellow lines in the airfields. Our robot could do that for them automatically. Of course we would need a bit stronger motors to pull heavy airplanes, but in theory the robot could already do that on a MUCH larger scale.
 3. **Skyscraper window cleaner**  
-Watching the window cleaners do their jobs in 100-floor skyscrapers is horrible. The basket they are getting lifted in seems shaky and unstable. Our robot could do the job for them the same way as the tile cleaner. A rope could drag the robot up while the sensors keep the lifting steady by detecting the lines between the class panels. 
+Watching the window cleaners do their jobs in the 100-floor skyscrapers is horrible. The baskets they are getting lifted in seems shaky and unstable. Our robot could do the job for them the same way as the tile cleaner. A rope could drag the robot up while the sensors keep the lifting steady by detecting the lines between the class panels. 
 4. **A self driving car**  
-Self driving cars actually got us the idea for the project. Our plan for using our robot to make one would be by adding extra lines on each side of the highways. The sensors could detect that one line and just follow it. Of course this idea is a bit out of reach as no one is going to start painting the roads for us but it is still an idea!
+Self driving cars actually got us the idea for the project. Our plan for using our robot to make one would be by adding extra lines on each side of the highways. The sensors could detect that one line and just follow it. Of course this idea is a bit out of reach as no one is going to start painting the roads again and for example Tesla is working on one that works fine without the extra lines, but it's still a good and relevant idea!
 
 **Feedback:**
 
