@@ -34,7 +34,7 @@ In the future our robot could be used for so so so many things. We'll list a cou
 1. **A really precise robot cleaner for tile floors**  
 It would be really easy to measure the sizes of the tiles, and make the robot follow the black lines between the tiles. The only thing we would have to figure out is how the robot knows which tile line to follow. 
 2. **Airfield plane dragger**  
-Everyone knows how the airplanes follow the yellow lines in the airfields. Our robot could do that for them automatically. Of course we would need a bit stronger motors to pull heavy airplanes, but in theory the robot could already do that on a MUCH smaller scale.
+Everyone knows how the airplanes follow the yellow lines in the airfields. Our robot could do that for them automatically. Of course we would need a bit stronger motors to pull heavy airplanes, but in theory the robot could already do that on a MUCH larger scale.
 3. **Skyscraper window cleaner**  
 Watching the window cleaners do their jobs in 100-floor skyscrapers is horrible. The basket they are getting lifted in seems shaky and unstable. Our robot could do the job for them the same way as the tile cleaner. A rope could drag the robot up while the sensors keep the lifting steady by detecting the lines between the class panels. 
 4. **A self driving car**  
