@@ -1,6 +1,5 @@
 **The line following robot**
 
-The course itself was really interesting and we liked the fact that we were able to do pretty much what ever we wanted based on our skill level. We are complete beginners with Digital Fabrication, but I think we succeeded well enough for first timers.
 
 **The aim:**
 
@@ -40,4 +39,4 @@ Self driving cars actually got us the idea for the project. Our plan for using o
 
 **Feedback:**
 
-There isn't much feedback to give as the course was well lead by the course staff. One thing we would like to change is more beginner friendly H-bridges just so the making of the circuit board would be way easier.
+The course itself was really interesting and we liked the fact that we were able to do pretty much what ever we wanted based on our own skill level. We are complete beginners with Digital Fabrication, but I think we succeeded well enough for first timers. There isn't much feedback to give as the course was well lead by the course staff. One thing we would like to change is more beginner friendly H-bridges just so the making of the circuit board would be way easier. As I have understood the percentage of succeeded circuit boards is really small.
