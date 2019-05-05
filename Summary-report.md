@@ -18,7 +18,7 @@ Still, We decided to finish the project with the plastic case as it works well e
 - Bahadir 3d modeled the chassis for the car. (week 6)
 - Markus and Lassi wired things up and put the parts together. (week 6-7)
 
-All the process steps can be easily found from the weekly reports. The right weeks should be added next to the things that has been done described above. We'd prefer keeping them separate from this summary report.
+All the process steps can be easily found from the weekly reports. The right weeks should be added next to the "Who did what and how:" described above. We'd prefer keeping them separate from this summary report.
 
 All the source files and binary files can be found from the code section of our GitHub.  
 Link to the powerpoint presentation:
