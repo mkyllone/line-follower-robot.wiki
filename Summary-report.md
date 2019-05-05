@@ -1,6 +1,3 @@
-**The line following robot**
-
-
 **The aim:**
 
 The aim was to make a robot that follows a line and we did succeed on that. We had couple different designs but we did arrive to the final solution quite quickly. The process is described in the weekly reports so we're not going to rewrite it here. The robot definitely has some things to improve on:
