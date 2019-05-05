@@ -1,1 +1,5 @@
 We had a small schedule problems between the team so we were unable to attach the parts to the 3D-printed base. For that reason we made a plastic prototype to test the robot's functionality. We connected the parts to a plastic prototype but we had a little trouble getting the robot moving. The first problem was a bit too heavy plastic prototype and the motors couldn't move the robot properly. The second problem was a very slippery floor where we tested the robot and the tire friction was too small. Also, the hockey tape we used as a line was too sticky. However, robot technology worked as we wanted. We got the robot to work by lifting the robot from the bottom with a little string when the power of the motors was enough to move the robot.
+
+![](https://github.com/mkyllone/line-follower-robot/blob/test/Finished%20prototype%20of%20the%20robot.png)
+
+Repository section contains a short video of the robot.
