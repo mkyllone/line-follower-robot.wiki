@@ -1,4 +1,4 @@
-**The aim:**
+**The aim of the project:**
 
 The aim was to make a robot that follows a line. We had couple different ides for the robot itself at the earlier stages of the project. But when we got the actual parts in our hands the final concept seemed logical to us. We had to use just 2 wheels for the robot.  
 
