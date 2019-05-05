@@ -11,12 +11,12 @@ Still, We decided to finish the project with the plastic case as it works well e
 
 **Who did what and how:**
 
-Lassi & Markus designed the first prototype of the robot using paint and paper. (week 1)
-Lassi 3d modeled the wheels and printed them using Fusion 360 and one of the smaller 3d printers. (week 2) 
-Markus designed the circuit board with Eagle and milled it with Lassi using the fablab's machine. (week 3) 
-Markus designed the code for the arduino using the arduino IDE.  (week 4)
-Bahadir 3d modeled the chassis for the car. (week 6)
-Markus and Lassi wired things up and put the parts together. (week 6-7)
+- Lassi & Markus designed the first prototype of the robot using paint and paper. (week 1)
+- Lassi 3d modeled the wheels and printed them using Fusion 360 and one of the smaller 3d printers. (week 2) 
+- Markus designed the circuit board with Eagle and milled it with Lassi using the fablab's machine. (week 3) 
+- Markus designed the code for the arduino using the arduino IDE.  (week 4)
+- Bahadir 3d modeled the chassis for the car. (week 6)
+- Markus and Lassi wired things up and put the parts together. (week 6-7)
 
 All the process steps can be easily found from the weekly reports. The right weeks should be added next to the things that has been done described above. We'd prefer keeping them separate from this summary report.
 
