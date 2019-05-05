@@ -10,4 +10,5 @@ After adding some tape to add more friction over the wheels and lifting the back
 
 Repository section contains a short video of the robot finishing the simple course with a slight lifting help.  
 
+https://github.com/mkyllone/line-follower-robot/blob/test/robot_video.mp4
 https://github.com/mkyllone/line-follower-robot/blob/test/robot_video2.mp4
