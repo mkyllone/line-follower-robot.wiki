@@ -1,4 +1,4 @@
-**3d modeling the wheels**
+# 3d modeling the wheels
 
 So we decided to make the wheels by ourselves as there aren’t other things to 3d print in our project. We have never 3d modeled / 3d printed before but 3d printing as a subject is really interesting and it was actually lots of fun getting familiar with it. 
 
