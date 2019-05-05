@@ -28,7 +28,7 @@ https://docs.google.com/presentation/d/1I6fuetgEOt2vKOuFy7tAwBb9QsPU3m5sf7ucmukq
 
 We learnt how to 3d model and 3d print. We also got familiar with drilling a circuit board and the basic knowledge of how to program the arduino and attach it to the motors and other parts was learnt. The most important lesson that we personally learnt on the course was that you should do good research before starting anything. There would have been way less problems if we learnt from other people's examples & mistakes before trying to do everything completely by ourselves.
 
-If someone is going to make a similar project, we recommend you to really put time into selecting the right materials as the DC motors aren't as powerful as you might think. Cardboard is way too light and tougher plastic bases are way too heavy. 
+If someone is going to make a similar project, we recommend you to really put time into selecting the right materials as the DC motors aren't as powerful as you might think. Cardboard is way too light and tougher plastic bases are way too heavy.
 
 In the future our robot could be used for so so so many things. We'll list a couple of ideas that we had on the course:
 1. **A really precise robot cleaner for tile floors.**
