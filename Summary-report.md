@@ -1,3 +1,5 @@
+**The line following robot**
+
 The course itself was really interesting and we liked the fact that we were able to do pretty much what ever we wanted based on our skill level. We are complete beginners with Digital Fabrication, but I think we succeeded well enough for first timers.
 
 **The aim:**
