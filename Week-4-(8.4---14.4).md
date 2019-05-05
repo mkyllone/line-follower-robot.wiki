@@ -6,10 +6,8 @@ This week we started to write the exact code for our robot. We had some difficul
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/truthtable.png)
 
-
-
-Also we started to assembly the parts on the board. H-bridges were so small that we had really trouble soldering the parts, we thought it was a lot easier. After soldering we tried to test our code but we couldn’t get it working in any way. We are still not sure why it didn’t work like we wanted, probably the problem was our bad soldering or wrongly designed circuit board.
+We also started assembling the parts on the circuit board. H-bridges were so small that we found soldering the parts together almost impossible. We thought it would be a lot easier and it definitely would have been if the H-bridges weren't so small. After soldering we tried to test the code and circuit board but nothing seemed to work. We aren't sure why it didn't work as intended but it's probably because of the quite bad soldering and (maybe) poorly designed circuit board.
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/circuitboard.jpg)
 
-After long stuck we decided to change plan and use L293D for driving motors that is a lot easier because it is so much larger in size and we can simulate it in tinkercad. More about this next week.
+After being stuck there for long enough we decided to change our plan and use a L293D H-bridge and a BreadBoard for the project. Using those would be a lot easier as they are so larger in size and we can surely simulate them in tinkercad. More about this next week.
