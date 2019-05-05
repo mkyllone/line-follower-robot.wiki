@@ -1,3 +1,4 @@
+# Playing with the tinkercad
 This week we made a new plan for driving motors, because the previous plan went wrong. The new plan is to use the L293D as a motor driver. We used online tinkercad because there is L293D component. Compared to the previous plan, we also added separated power sources, one for Arduino and one for motors.
 
 
