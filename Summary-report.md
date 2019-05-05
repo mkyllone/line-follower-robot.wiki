@@ -1,20 +1,23 @@
 **The aim:**
 
-The aim was to make a robot that follows a line and we did succeed on that. We had couple different designs but we did arrive to the final solution quite quickly. The process is described in the weekly reports so we're not going to rewrite it here. The robot definitely has some things to improve on:
-- Better tape to use for the track (the one hockey players put on their hockey sticks seems to be way too sticky.)
-- Also using another assembly method than taping would have made the robot prettier (we weren't sure if we should return the parts later on for such a simple project so we didn't glue anything together.) 
+The aim was to make a robot that follows a line. We had couple different ides for the robot itself at the earlier stages of the project. But when we got the actual parts in our hands the final concept seemed logical to us. We had to use just 2 wheels for the robot.
+We had lots of prototypes for the chassis of the robot as it was hard to decide which material had the right weight for the robot. At first we tried to use cardboard (we had to rush it for the final presentation.) it actually ended up being way too light and the robot moved way too fast to be controlled by the sensors. This was a complete shock to us as we didn't expect the motors to be that quick.
+The next one we did was made out of Plastic phone case. We arrived to that conclusion because it would have been easy to add weight into the case if it was needed. A couple grams of sand for example would make a huge difference.
+Once again we were surprised by the fact that now the case itself was way too heavy for the motors (even without extra weight added.) We had to pull the back of the robot slightly so it moves forwards. 
+Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow a line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot. Also the fact that we used the sticky tape that hockey players put on their hockey sticks could have affect on the robot's movement. 
 
 **Who did what and how:**
 
-Lassi & Markus designed the first prototype of the robot. (week 1)
-Lassi 3d modeled the wheels and printed them using Fusion 360. (week 2) 
+Lassi & Markus designed the first prototype of the robot using paint and paper. (week 1)
+Lassi 3d modeled the wheels and printed them using Fusion 360 and one of the smaller 3d printers. (week 2) 
 Markus designed the circuit board with Eagle and milled it with Lassi using the fablab's machine. (week 3) 
 Markus designed the code for the arduino using the arduino IDE.  (week 4)
 Bahadir 3d modeled the chassis for the car. (week 6)
-Markus and Lassi wired things up and put the parts together. (week 7)
+Markus and Lassi wired things up and put the parts together. (week 6-7)
 
-All the process steps can be easily found from the weekly reports so we aren't going to rewrite them here. 
-Source files can be found from the code section of our GitHub.  
+All the process steps can be easily found from the weekly reports. The right weeks should be added next to the things that has been done described above. We'd prefer keeping them separate from this summary report.
+
+All the source files and binary files can be found from the code section of our GitHub.  
 Link to the powerpoint presentation:
 https://docs.google.com/presentation/d/1I6fuetgEOt2vKOuFy7tAwBb9QsPU3m5sf7ucmukqxiI/edit#slide=id.g56b1b3e991_0_5
 
