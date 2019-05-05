@@ -1,6 +1,6 @@
 This week, our goal was to come up with the idea for our project. We would make something that moves on wheels for sure. 
 
-The first plan was to use a sensor to detect the walls in front of the car so it wouldn't crash. We drew a quick sketch of the car based on our first ideas. 
+The first plan was to use a sensor that detects the walls in front of the car so it wouldn't crash. We drew a quick sketch of the car based on our first ideas. 
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/sketch_1.png)
 
