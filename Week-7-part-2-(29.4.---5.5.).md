@@ -1,4 +1,4 @@
-# The final week
+# Finally some real testing
 We had a small schedule problems between the team so we weren't able to attach the parts to the laser cut base. Because of that we made a plastic prototype out of a phone case to test the robot's functionality. After connecting the parts together correctly we noticed that the robot doesn't move. 
 1. problem was that the prototype was a bit too heavy and the motors couldn't move the robot correctly.  
 2. problem was that the very slippery floor where we tested the robot gave the wheels too low friction.  
