@@ -1,9 +1,12 @@
 **The aim:**
 
 The aim was to make a robot that follows a line. We had couple different ides for the robot itself at the earlier stages of the project. But when we got the actual parts in our hands the final concept seemed logical to us. We had to use just 2 wheels for the robot.  
+
 We had lots of prototypes for the chassis of the robot as it was hard to decide which material had the right weight for the robot. At first we tried to use cardboard (we had to rush it for the final presentation.) it actually ended up being way too light and the robot moved way too fast to be controlled by the sensors. This was a complete shock to us as we didn't expect the motors to be that quick.  
+
 The next one we did was made out of Plastic phone case. We arrived to that conclusion because it would have been easy to add weight into the case if it was needed. A couple grams of sand for example would make a huge difference.
 Once again we were surprised by the fact that now the case itself was way too heavy for the motors (even without extra weight added.) We had to pull the back of the robot slightly so it moves forwards.  
+
 Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow a line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot. Also the fact that we used the sticky tape that hockey players put on their hockey sticks could have affect on the robot's movement. 
 
 **Who did what and how:**
