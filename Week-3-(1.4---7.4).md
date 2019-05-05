@@ -1,4 +1,4 @@
-This week we started to think about how we can make our robot work like we want. We are using A4953 H-bridges to spin motors and for that we are going to need 4 outputs from Arduino, they are pinned to digital pins 4, 5, 6 and 7. Inputs for sensors are pinned to digital pins 2 and 3.  At this point we thought its enough to have only one power source for the whole system, but we were told that we need separate power sources for motors and for Arduino, we will tell more about this in later weeks. The picture below is approximate.
+This week we started to think of ways how we could make our robot work the way we want it to. We are using A4953 H-bridges to spin the motors and we are going to need 4 outputs from Arduino for that. They are pinned to digital pins 4, 5, 6 and 7. Inputs for sensors are pinned to digital pins 2 and 3.  At this point we thought its enough to have only one power source for the whole system, but we were told that we need separate power sources for the motors and for the Arduino. We will discuss about this in the later weeks. The picture below is approximate.
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/function.png)
 
