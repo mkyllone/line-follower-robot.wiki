@@ -6,7 +6,7 @@ We had lots of prototypes for the chassis of the robot as it was hard to decide 
 
 The next one we did was made out of Plastic phone case. We wanted to get to testing the robot and filming a video of it although the real laser cut chassis wasn't ready yet. Once again we were surprised by the fact that now the case itself was way too heavy for the motors. We had to pull the back of the robot slightly so it moves forwards.  
 
-Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow the line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot. Also the fact that we used the sticky tape that hockey players put on their hockey sticks for the track could have affect on the robot's movement. 
+Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow the line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot.
 
 **Who did what and how:**
 
