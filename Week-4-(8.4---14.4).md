@@ -10,4 +10,4 @@ We also started assembling the parts on the circuit board. H-bridges were so sma
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/circuitboard.jpg)
 
-After being stuck there for long enough we decided to change our plan and use a L293D H-bridge and a BreadBoard for the project. Using those would be a lot easier as they are so larger in size and we can surely simulate them in tinkercad. More about this next week.
+After being stuck there for long enough we decided to change our plan and use a L293D H-bridge and a BreadBoard for the project. Using those would be a lot easier as they are larger in size and we can for sure simulate them in tinkercad. More about this next week.
