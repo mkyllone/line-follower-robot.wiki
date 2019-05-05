@@ -1,4 +1,4 @@
-This week we started to write the exact code for our robot. We had little trouble because we couldn't simulate it because tinkercad does not have the components we use. However, after a little research, we got the code done. Below is a couple of pictures of how it should work.
+This week we started to write the exact code for our robot. We had some difficulties with simulating the project as tinkercad doesn't have all the parts that we are using. However, we got the code done well enough with the parts that we found. Here are some pictures of the code.
 
 ![](https://github.com/mkyllone/line-follower-robot/blob/test/code1.png)
 
