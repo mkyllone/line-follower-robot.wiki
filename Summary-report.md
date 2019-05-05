@@ -7,7 +7,7 @@ We had lots of prototypes for the chassis of the robot as it was hard to decide 
 The next one we did was made out of Plastic phone case. We arrived to that conclusion because it would have been easy to add weight into the case if it was needed. A couple grams of sand for example would make a huge difference.
 Once again we were surprised by the fact that now the case itself was way too heavy for the motors (even without extra weight added.) We had to pull the back of the robot slightly so it moves forwards.  
 
-Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow a line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot. Also the fact that we used the sticky tape that hockey players put on their hockey sticks could have affect on the robot's movement. 
+Still, We decided to finish the project with the plastic case as it works well enough. The teamwork of the sensors and the motors can be seen and they are working as they are supposed to. The robot actually DOES follow a line. We could still test bahadir's beautiful chassis on our own time as it seems to be really good for the robot. Also the fact that we used the sticky tape that hockey players put on their hockey sticks for the track could have affect on the robot's movement. 
 
 **Who did what and how:**
 
