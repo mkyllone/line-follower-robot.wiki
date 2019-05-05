@@ -1,1 +1,2 @@
-hi
+# The cardboard prototype
+The final presentation was getting closer and closer so we had to improvise a bit with the base of our robot. The first things that we found were cardboard and tape. So we put the robot together using those. It was never supposed to move forwards at this point. Just letting everyone know how the design is going to look was the point.  
